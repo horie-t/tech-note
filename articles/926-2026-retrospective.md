@@ -8,7 +8,7 @@ published: false
 
 [昨年に引き続き](https://zenn.dev/thorie/articles/926-2025-retrospective)、2026年も振り返り記事を書いてみる。
 
-今年は人生の中で激変の年だった。年始には自分のコードを書く遅さが悩みだったが、AIによってコードを書かなくなるという、まさかの展開になった。40年近くプログラミングをしてきたが、それをこんな形で終わらせるとは思ってもみなかった。
+今年は人生の中で激変の年だった。年始には自分のコードを書く遅さが悩みだったが、年末にはAIがコードを書くから遅さは問題にならなくなったという、まさかの展開になった。中学生の頃からの40年近いプログラミング歴がこんな終わり方をするとは思わなかった。
 
 ## 抱負とその結果
 
@@ -34,26 +34,15 @@ published: false
 * **1月:** 『[Spring AI入門](https://amzn.asia/d/0gDKrbBn)』の執筆。
 * **2月:** 『[Spring AI入門](https://amzn.asia/d/0gDKrbBn)』の執筆。
 * **3月:** 『[Spring AI入門](https://amzn.asia/d/0gDKrbBn)』の執筆。[OmniMouse](https://github.com/horie-t/omni-mouse)の開発を再始動させた。JavaでAI駆動開発の組込み関連の開発へのAIの活用事例になると考えて再開。[関数型ドメインモデリング](https://tatsu-zine.com/books/domain-modeling-made-functional)を[Javaで実装](https://github.com/horie-t/programming-study/tree/master/functional_domain_modeling_in_java)してみた。
-* **4月:**
-  * [OmniMouse](https://github.com/horie-t/omni-mouse)の開発。ユニバーサル基板での配線のはんだ付けをミスってモータ・ドライバの回路を壊してしまい、モータ・ドライバを買い直す羽目になった。はんだ付けは老眼には厳しいと実感する年頃になってきた事を痛感した。
-  * [関数型ドメインモデリング](https://tatsu-zine.com/books/domain-modeling-made-functional)を[Javaで実装](https://github.com/horie-t/programming-study/tree/master/functional_domain_modeling_in_java)を続ける。
-* **5月:** 
-  * [関数型ドメインモデリング](https://tatsu-zine.com/books/domain-modeling-made-functional)を[Javaで実装](https://github.com/horie-t/programming-study/tree/master/functional_domain_modeling_in_java)を続ける。
-* **6月:** 
-  * [関数型ドメインモデリング](https://tatsu-zine.com/books/domain-modeling-made-functional)を[Javaで実装](https://github.com/horie-t/programming-study/tree/master/functional_domain_modeling_in_java)するのを完成させて[Zennの記事](https://zenn.dev/thorie/articles/548pro-domain-modeling-made-func-in-j)にまとめた。ページビューが300弱ぐらいでプチバズって嬉しかった。
-  * [AI駆動開発でスクラッチからSaaSアプリケーションを実装する](https://zenn.dev/thorie/articles/548se-ai-driven-development)。まさか2日でここまでのものが作れるとは思わなかった。Zennの時事は7000PVぐらいで、ここまでアクセスが増えるとは思わなかった。
-* **7月:**
-  * [OmniMouse](https://github.com/horie-t/omni-mouse)の開発を断念し、[krilly](https://github.com/horie-t/krilly)というマイクロマウスを作り始めた。
-* **8月:**
-  * [krilly](https://github.com/horie-t/krilly)の開発。
-* **9月:**
-  * [krilly](https://github.com/horie-t/krilly)の開発。[マイクロマウス北陸信越地区大会](https://sites.google.com/site/mouse8hokushin/)に参加するもリタイア。
-* **10月:**
-  * [krilly](https://github.com/horie-t/krilly)という[マイクロマウス](https://www.ntf.or.jp/?page_id=25)の改善。[マイクロマウス北陸信越地区大会](https://sites.google.com/site/mouse8hokushin/)での反省点の改善を行った。
-* **11月:**
-  * [krilly](https://github.com/horie-t/krilly)の開発。[マイクロマウス金沢草の根大会](https://sites.google.com/a/itolab-ktc.com/mouse_hokuriku/%E7%AC%AC13%E5%9B%9E%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%83%9E%E3%82%A6%E3%82%B9%E9%87%91%E6%B2%A2%E8%8D%89%E3%81%AE%E6%A0%B9%E5%A4%A7%E4%BC%9A)に参加。特別賞を頂く。
-* **12月:**
-  * [krilly](https://github.com/horie-t/krilly)の開発。Ver. 2の開発を進める。走行中でもカメラの画像を使って位置補正する機能や、最初に迷路の画像を撮影して迷路のマップを作る機能を追加する予定。
+* **4月:** [OmniMouse](https://github.com/horie-t/omni-mouse)の開発。ユニバーサル基板での配線のはんだ付けをミスってモータ・ドライバの回路を壊してしまい、モータ・ドライバを買い直す羽目になった。はんだ付けは老眼には厳しいと実感する年頃になってきた事を痛感した。また [関数型ドメインモデリング](https://tatsu-zine.com/books/domain-modeling-made-functional)を[Javaで実装](https://github.com/horie-t/programming-study/tree/master/functional_domain_modeling_in_java)を続ける。
+* **5月:** [関数型ドメインモデリング](https://tatsu-zine.com/books/domain-modeling-made-functional)を[Javaで実装](https://github.com/horie-t/programming-study/tree/master/functional_domain_modeling_in_java)を続ける。
+* **6月:** [関数型ドメインモデリング](https://tatsu-zine.com/books/domain-modeling-made-functional)を[Javaで実装](https://github.com/horie-t/programming-study/tree/master/functional_domain_modeling_in_java)するのを完成させて[Zennの記事](https://zenn.dev/thorie/articles/548pro-domain-modeling-made-func-in-j)にまとめた。ページビューが300弱ぐらいでプチバズって嬉しかった。そして[AI駆動開発でスクラッチからSaaSアプリケーションを実装](https://zenn.dev/thorie/articles/548se-ai-driven-development)した。
+* **7月:** [OmniMouse](https://github.com/horie-t/omni-mouse)の開発を断念し、[krilly](https://github.com/horie-t/krilly)というマイクロマウスを作り始めた。
+* **8月:** [krilly](https://github.com/horie-t/krilly)の開発。
+* **9月:** [krilly](https://github.com/horie-t/krilly)の開発。[マイクロマウス北陸信越地区大会](https://sites.google.com/site/mouse8hokushin/)に参加するもリタイア。
+* **10月:** [krilly](https://github.com/horie-t/krilly)という[マイクロマウス](https://www.ntf.or.jp/?page_id=25)の改善。[マイクロマウス北陸信越地区大会](https://sites.google.com/site/mouse8hokushin/)での反省点の改善を行った。
+* **11月:** [krilly](https://github.com/horie-t/krilly)の開発。[マイクロマウス金沢草の根大会](https://sites.google.com/a/itolab-ktc.com/mouse_hokuriku/%E7%AC%AC13%E5%9B%9E%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%83%9E%E3%82%A6%E3%82%B9%E9%87%91%E6%B2%A2%E8%8D%89%E3%81%AE%E6%A0%B9%E5%A4%A7%E4%BC%9A)に参加。特別賞を頂く。
+* **12月:** [krilly](https://github.com/horie-t/krilly)の開発。Ver. 2の開発を進める。走行中でもカメラの画像を使って位置補正する機能や、最初に迷路の画像を撮影して迷路のマップを作る機能を追加する予定。
 
 ## アウトプット
 
