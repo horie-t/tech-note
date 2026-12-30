@@ -31,3 +31,5 @@ published: true
   つくづく、5年前この本があればと思う。
 * [オブザーバビリティ・エンジニアリング](https://www.oreilly.co.jp/books/9784814400126/): (第1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15章)  
   モニタリングとオブザーバビリティの違いが分かっていなかったので、読んでみた。
+* [考える脳　考えるコンピューター](https://www.hayakawa-online.co.jp/shop/g/g0000614336/) (第1, 2, 3, 4, 5, 6, 7, 8章; 読了)  
+  [AI QUEST](https://www.youtube.com/playlist?list=PLXqW0TzOy8AhnYJ3I_fW6iKihk74yBWZ4)で紹介されていたので読んでみた。原著が出版された年を考えると内容の正確さに驚く。
