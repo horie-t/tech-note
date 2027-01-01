@@ -3,7 +3,7 @@ title: "2027年の抱負"
 emoji: "🐡"
 type: "idea" # tech: 技術記事 / idea: アイデア
 topics: ["目標", "ポエム"]
-published: false
+published: true
 ---
 
 2026年の[抱負](https://zenn.dev/thorie/articles/926-2026-resolutions)と[振り返り](https://zenn.dev/thorie/articles/926-2026-retrospective)を踏まえて、2027年の抱負を立ててみた。
